@@ -50,15 +50,15 @@ export function PlaqueInscriptionCard({
           dir="ltr"
           className={`relative z-10 space-y-2 sm:space-y-2.5 select-all leading-[1.35] ${
             enlarged
-              ? "text-[18px] sm:text-[26px] md:text-[32px]"
-              : "text-[13.5px] sm:text-[19px] lg:text-[17px] xl:text-[20px]"
+              ? "text-[clamp(13px,3.4vw,26px)] sm:text-[26px] md:text-[32px]"
+              : "text-[clamp(11.5px,3.1vw,16px)] sm:text-[19px] lg:text-[clamp(15px,1.4vw,20px)] xl:text-[20px]"
           }`}
           style={{ filter: "drop-shadow(0 2px 3px rgba(0,0,0,0.65))" }}
         >
           {glyphLines.map((line, i) => (
             <div
               key={i}
-              className="whitespace-nowrap tracking-[0.02em] bg-gradient-to-b from-[#FFF3BA] via-[#E2BD52] to-[#A6791E] bg-clip-text text-transparent font-semibold"
+              className="whitespace-nowrap tracking-normal sm:tracking-[0.02em] bg-gradient-to-b from-[#FFF3BA] via-[#E2BD52] to-[#A6791E] bg-clip-text text-transparent font-semibold"
               style={{ WebkitTextStroke: "0.35px rgba(246, 226, 159, 0.55)" }}
             >
               {line}
