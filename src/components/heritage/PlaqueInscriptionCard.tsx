@@ -26,7 +26,7 @@ export function PlaqueInscriptionCard({
     <div className="relative w-full p-[2px] bg-gradient-to-br from-[#F6E29F] via-[#C8A232] to-[#7A5410] shadow-[0_24px_60px_rgba(0,0,0,0.5)]">
       <div
         className={`relative w-full bg-[radial-gradient(circle_at_50%_32%,#19478E_0%,#0B2860_55%,#05153A_100%)] text-center overflow-hidden ${
-          enlarged ? "px-6 py-10 sm:px-12 sm:py-14" : "px-5 py-7 sm:px-8 sm:py-9"
+          enlarged ? "px-4 py-10 sm:px-12 sm:py-14" : "px-3.5 py-7 sm:px-8 sm:py-9"
         }`}
       >
         <div className="absolute inset-2 border border-[#DFBF57]/70 pointer-events-none" />
@@ -50,8 +50,8 @@ export function PlaqueInscriptionCard({
           dir="ltr"
           className={`relative z-10 space-y-2 sm:space-y-2.5 select-all leading-[1.35] ${
             enlarged
-              ? "text-[clamp(13px,3.4vw,26px)] sm:text-[26px] md:text-[32px]"
-              : "text-[clamp(11.5px,3.1vw,16px)] sm:text-[19px] lg:text-[clamp(15px,1.4vw,20px)] xl:text-[20px]"
+              ? "text-[clamp(11px,3vw,26px)] sm:text-[26px] md:text-[32px]"
+              : "text-[clamp(10.5px,2.75vw,15px)] sm:text-[19px] lg:text-[clamp(15px,1.4vw,20px)] xl:text-[20px]"
           }`}
           style={{ filter: "drop-shadow(0 2px 3px rgba(0,0,0,0.65))" }}
         >
