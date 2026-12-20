@@ -51,7 +51,7 @@ export function PlaqueInscriptionCard({
           className={`relative z-10 space-y-2 sm:space-y-2.5 select-all leading-[1.35] ${
             enlarged
               ? "text-[clamp(11px,3vw,26px)] sm:text-[26px] md:text-[32px]"
-              : "text-[clamp(10.5px,2.75vw,15px)] sm:text-[19px] lg:text-[clamp(15px,1.4vw,20px)] xl:text-[20px]"
+              : "text-[clamp(8px,2.75vw,15px)] sm:text-[19px] lg:text-[clamp(15px,1.4vw,20px)] xl:text-[20px]"
           }`}
           style={{ filter: "drop-shadow(0 2px 3px rgba(0,0,0,0.65))" }}
         >
