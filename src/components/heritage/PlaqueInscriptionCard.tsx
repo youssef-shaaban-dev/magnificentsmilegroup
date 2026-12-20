@@ -58,7 +58,7 @@ export function PlaqueInscriptionCard({
           {glyphLines.map((line, i) => (
             <div
               key={i}
-              className="whitespace-nowrap tracking-normal sm:tracking-[0.02em] bg-gradient-to-b from-[#FFF3BA] via-[#E2BD52] to-[#A6791E] bg-clip-text text-transparent font-semibold"
+              className="whitespace-normal wrap-break-word tracking-normal sm:tracking-[0.02em] bg-linear-to-b from-[#FFF3BA] via-[#E2BD52] to-[#A6791E] bg-clip-text text-transparent font-semibold"
               style={{ WebkitTextStroke: "0.35px rgba(246, 226, 159, 0.55)" }}
             >
               {line}
@@ -66,7 +66,7 @@ export function PlaqueInscriptionCard({
           ))}
         </div>
 
-        <div className="relative z-10 mt-6 sm:mt-7 mx-auto w-28 h-[1.5px] bg-gradient-to-r from-transparent via-[#E5C25C] to-transparent" />
+        <div className="relative z-10 mt-6 sm:mt-7 mx-auto w-28 h-[1.5px] bg-linear-to-r from-transparent via-[#E5C25C] to-transparent" />
       </div>
     </div>
   );
